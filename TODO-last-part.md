@@ -11,7 +11,7 @@
 * Navigate to folder in terminal 
 * Generate new project with: `ng new ProjectName --directory ./` and select routing(yes), and SCSS.
 * Serve project with `ng serve`
-* Open [localhost:4200](localhost:4200) in the browser of your choice 
+* Open [localhost:4200](http://localhost:4200/)` in the browser of your choice 
 
 ## Adding material design 
 
