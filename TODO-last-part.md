@@ -28,7 +28,6 @@
 * add to styles.scss: `@import "~normalize.css/normalize.css";`
 
 ## Creating first component
-* Open extra/new terminal
 * Run `ng generate component Home` (or just `ng g c Home`) in project root folder
 * Open angular project in VSCode and navigate to src/app/
 * Add Home component to `app-routing.module.ts` by adding it to `const routes` like so:
