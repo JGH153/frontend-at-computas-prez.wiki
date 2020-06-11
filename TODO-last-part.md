@@ -14,4 +14,33 @@
 * Open [localhost:4200](http://localhost:4200/) in the browser of your choice 
 
 ## Adding material design 
+* Stop the ng serve command
+* Run `ng add @angular/material`
+* Select a theme
+* "Set up global Angular Material typography styles?" **Yes**
+* "Set up browser animations for Angular Material?" **Yes**
+* Serve project with `ng serve`
+* Open [localhost:4200](http://localhost:4200/) in the browser of your choice 
 
+## Creating first component
+* Open extra/new terminal
+* Run `ng generate component Home` (or just `ng g c Home`) in project root folder
+* Open angular project in VSCode and navigate to src/app/
+* Add Home component to `app-routing.module.ts` by adding it to `const routes` like so:
+
+`
+const routes: Routes = [
+  {
+    path: '',
+    component: HomeComponent
+  }
+];
+`
+
+* View in browser at [localhost:4200](http://localhost:4200/)
+
+## Continue learning Angular
+* https://angular.io/docs
+* https://www.udemy.com/course/the-complete-guide-to-angular-2/
+
+## Hosting with Firebase
