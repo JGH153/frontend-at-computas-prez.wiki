@@ -26,6 +26,7 @@
 * https://necolas.github.io/normalize.css/
 * Install with npm `npm install normalize.css --save`
 * add to styles.scss: `@import "~normalize.css/normalize.css";`
+* Restart ng serve
 
 ## Creating first component
 * Run `ng generate component Home` (or just `ng g c Home`) in project root folder
