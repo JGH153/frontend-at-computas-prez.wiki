@@ -22,6 +22,8 @@
 * Serve project with `ng serve`
 * Open [localhost:4200](http://localhost:4200/) in the browser of your choice 
 
+## Add normalizer
+
 ## Creating first component
 * Open extra/new terminal
 * Run `ng generate component Home` (or just `ng g c Home`) in project root folder
