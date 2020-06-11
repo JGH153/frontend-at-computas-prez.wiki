@@ -23,6 +23,7 @@
 * Open [localhost:4200](http://localhost:4200/) in the browser of your choice 
 
 ## Add normalizer
+* https://necolas.github.io/normalize.css/
 
 ## Creating first component
 * Open extra/new terminal
@@ -46,3 +47,4 @@ const routes: Routes = [
 * https://www.udemy.com/course/the-complete-guide-to-angular-2/
 
 ## Hosting with Firebase
+* https://github.com/firestoreworkshop/frontend/wiki/Publish-webpage-to-firebase
