@@ -24,7 +24,7 @@
 
 ## Add normalizer
 * https://necolas.github.io/normalize.css/
-* Install with npm
+* Install with npm `npm install normalize.css --save`
 * add to styles.scss: `@import "~normalize.css/normalize.css";`
 
 ## Creating first component
