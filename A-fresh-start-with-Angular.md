@@ -1,5 +1,3 @@
-# A fresh start with Angular
-
 ## Prerequisites
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [node (LTS)](https://nodejs.org/en/download/)
