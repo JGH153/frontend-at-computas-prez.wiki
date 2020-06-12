@@ -47,4 +47,5 @@ const routes: Routes = [
 * https://www.udemy.com/course/the-complete-guide-to-angular-2/
 
 ## Hosting with Firebase
+* Will show
 * https://github.com/firestoreworkshop/frontend/wiki/Publish-webpage-to-firebase
